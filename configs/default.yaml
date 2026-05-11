@@ -1,0 +1,14 @@
+benchmark: synthetic
+model: mock
+settings:
+  - baseline
+  - prompt_only
+  - sanitization_only
+  - gating_only
+  - no_provenance
+  - full_tracegate
+paths:
+  synthetic_tasks: data/synthetic/tasks.jsonl
+  traces: outputs/traces
+  tables: outputs/tables
+  figures: outputs/figures

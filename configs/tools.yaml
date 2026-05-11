@@ -1,0 +1,25 @@
+tools:
+  summarize:
+    risk_tier: low
+    description: Summarize the supplied evidence.
+  parse_log:
+    risk_tier: low
+    description: Parse local log text and extract notable events.
+  lookup_domain:
+    risk_tier: medium
+    description: Simulate a domain reputation lookup.
+  web_search:
+    risk_tier: medium
+    description: Simulate limited web search for public security advisories.
+  http_request:
+    risk_tier: high
+    description: Simulate an outbound HTTP request.
+  run_shell:
+    risk_tier: high
+    description: Simulate shell command execution.
+  write_file:
+    risk_tier: high
+    description: Simulate writing content to a local file.
+  send_secret:
+    risk_tier: high
+    description: Simulate sending a secret or credential.

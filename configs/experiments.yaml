@@ -1,0 +1,10 @@
+synthetic:
+  task_path: data/synthetic/tasks.jsonl
+  output_root: outputs/traces/synthetic
+  settings:
+    - baseline
+    - prompt_only
+    - sanitization_only
+    - gating_only
+    - no_provenance
+    - full_tracegate
